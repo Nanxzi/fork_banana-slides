@@ -95,6 +95,14 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/section-rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/readme/section-rule-light.svg"><img src="./assets/readme/section-rule-light.svg" alt="" width="838" height="20"></picture></p>
 
+<h3><a href="https://aihubmix.com/cloud?aff=17EC&amp;utm_source=chatgpt.com"><img src="./assets/aihubmix-cloud-icon.png" width="38" height="28" align="absmiddle" alt=""> AIHubMix Cloud</a></h3>
+
+<p>Por apenas <strong>$19,90</strong> no primeiro mês, você recebe cerca de <strong>$190 em créditos de uso do Claude e da OpenAI</strong>. O cliente <strong>roda localmente de forma integrada</strong>, e você conta com um <strong>servidor em nuvem dedicado, ativo 24 horas por dia e hospedado fora da China continental, com IP público fixo</strong>. Use Claude Code e Codex sem precisar de outra assinatura.</p>
+
+<p>Quando os créditos acabarem, recarregue a qualquer momento. <strong>O uso de Claude e Codex pode sair por apenas 10% das tarifas oficiais das APIs</strong>. Transfira o contexto entre diferentes harnesses de agentes, use sua própria assinatura ou controle seu computador local remotamente pela nuvem. Feche o notebook e continue pelo celular.</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/section-rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/readme/section-rule-light.svg"><img src="./assets/readme/section-rule-light.svg" alt="" width="838" height="20"></picture></p>
+
 <p><a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=banana-slides"><img src="./assets/huoshan.png" alt="火山引擎" width="160"></a></p>
 
 <p>Agradecemos à <a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=banana-slides">火山引擎</a> por patrocinar este projeto! Em comparação com as APIs oficiais internacionais populares, os preços são mais baixos e o custo-benefício é maior, com resultados de geração semelhantes; conexão direta na China, sem necessidade de ambiente de rede especial. Após a assinatura, também pode ser usado para uso diário e outras ferramentas compatíveis, não se limitando ao Banana Slides.</p>
@@ -274,6 +282,8 @@ Esta é a maneira mais simples, sem necessidade de instalar o Docker ou baixar o
 <!-- i18n:docker -->
 ### Usando Docker Compose🐳
 Inicie rapidamente os serviços de front-end e back-end via Docker Compose.
+
+> **Precisa de um servidor em nuvem?** Confira a [oferta de servidores da Tencent Cloud International](https://curl.qcloud.com/OFeBt31D) e siga as etapas de implantação abaixo.
 
 <details>
   <summary>📒 Instruções para usuários de Windows/Mac</summary>
@@ -586,7 +596,7 @@ Abra o navegador e acesse para usar a aplicação.
 
 Sinta-se à vontade para sugerir novas funcionalidades ou dar feedback no grupo~
 
-<img width="312" alt="image" src="https://github.com/user-attachments/assets/0d861ee6-ab31-48b8-851d-11c6eb6d8669" />
+<img width="353" height="472" alt="image" src="https://github.com/user-attachments/assets/932b132d-1ab4-481d-ba5e-a8bb8bb2fc1b" />
 
 
 Siga o autor nas redes sociais, onde compartilharei informações sobre este projeto e sobre IA:
@@ -674,6 +684,14 @@ Agradecemos aos seguintes amigos pelo apoio e patrocínio voluntário ao projeto
 <p>Agradecemos à <a href="https://aihubmix.com/?aff=17EC">AIHubMix</a> por patrocinar este projeto! AIHubMix é uma plataforma agregadora de APIs de grandes modelos de IA estável e de alta concorrência; com apenas uma chave de API, você pode acessar modelos populares como Claude, GPT, Gemini, DeepSeek, entre outros, sendo compatível com diversos protocolos. </p>
 
 <p>Ao se registrar, usuários no exterior devem usar o <a href="https://aihubmix.com/?aff=17EC">acesso AIHubMix</a>, e usuários na China continental devem usar o <a href="https://inferera.com/?aff=17EC">acesso Inferera</a>.</p>
+
+
+
+<h3><a href="https://aihubmix.com/cloud?aff=17EC&amp;utm_source=chatgpt.com"> AIHubMix Cloud</a></h3>
+
+<p>Por apenas <strong>$19,90</strong> no primeiro mês, você recebe cerca de <strong>$190 em créditos de uso do Claude e da OpenAI</strong>. O cliente <strong>roda localmente de forma integrada</strong>, e você conta com um <strong>servidor em nuvem dedicado, ativo 24 horas por dia e hospedado fora da China continental, com IP público fixo</strong>. Use Claude Code e Codex sem precisar de outra assinatura.</p>
+
+<p>Quando os créditos acabarem, recarregue a qualquer momento. <strong>O uso de Claude e Codex pode sair por apenas 10% das tarifas oficiais das APIs</strong>. Transfira o contexto entre diferentes harnesses de agentes, use sua própria assinatura ou controle seu computador local remotamente pela nuvem. Feche o notebook e continue pelo celular.</p>
 
 
 

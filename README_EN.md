@@ -95,6 +95,14 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/section-rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/readme/section-rule-light.svg"><img src="./assets/readme/section-rule-light.svg" alt="" width="838" height="20"></picture></p>
 
+<h3><a href="https://aihubmix.com/cloud?aff=17EC&amp;utm_source=chatgpt.com"><img src="./assets/aihubmix-cloud-icon.png" width="38" height="28" align="absmiddle" alt=""> AIHubMix Cloud</a></h3>
+
+<p>Just <strong>$19.9</strong> for the first month, with about <strong>$190 in Claude and OpenAI usage credits</strong>. The client <strong>runs seamlessly on your local machine</strong>, and you get a <strong>dedicated, always-on cloud host outside mainland China with a static public IP</strong>. Use Claude Code and Codex without a separate subscription.</p>
+
+<p>Top up anytime when you run out of credits. <strong>Claude and Codex usage can each cost as little as 10% of official API rates</strong>. Carry context across agent harnesses, bring your own subscription, or control your local computer remotely from the cloud. Close your laptop and pick up on your phone.</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/section-rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/readme/section-rule-light.svg"><img src="./assets/readme/section-rule-light.svg" alt="" width="838" height="20"></picture></p>
+
 <p><a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=banana-slides"><img src="./assets/huoshan.png" alt="火山引擎" width="160"></a></p>
 
 <p>Thanks to <a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=banana-slides">Volcengine</a> for sponsoring this project! Compared to major overseas official APIs, it offers lower prices and higher cost-effectiveness with similar generation results. It provides direct domestic connection, requiring no special network environment. Once subscribed, it can also be used for daily tasks and other compatible tools, not limited to Banana Slides.</p>
@@ -280,6 +288,8 @@ This is the simplest method, requiring no Docker installation or project downloa
 <!-- i18n:docker -->
 ### Using Docker Compose 🐳
 Quickly start front-end and back-end services via Docker Compose.
+
+> **Need a cloud server?** Check out the [Tencent Cloud International server promotion](https://curl.qcloud.com/OFeBt31D), then follow the deployment steps below.
 
 <details>
   <summary>📒 Instructions for Windows/Mac Users</summary>
@@ -594,7 +604,7 @@ Open your browser to access and use the application.
 
 Feel free to suggest new features or provide feedback in the group!
 
-<img width="312" alt="image" src="https://github.com/user-attachments/assets/0d861ee6-ab31-48b8-851d-11c6eb6d8669" />
+<img width="353" height="472" alt="image" src="https://github.com/user-attachments/assets/932b132d-1ab4-481d-ba5e-a8bb8bb2fc1b" />
 
 
 Feel free to follow the author on social media, where I will share updates about this project and information regarding AI:
@@ -683,6 +693,14 @@ Thanks to the following friends for their generous sponsorship and support of th
 <p>Thanks to <a href="https://aihubmix.com/?aff=17EC">AIHubMix</a> for sponsoring this project! AIHubMix is a stable, high-concurrency AI large model API aggregation platform. A single API Key provides access to mainstream models such as Claude, GPT, Gemini, and DeepSeek, supporting multiple protocols. </p>
 
 <p>When registering, overseas users please use the <a href="https://aihubmix.com/?aff=17EC">AIHubMix portal</a>, and users in Mainland China please use the <a href="https://inferera.com/?aff=17EC">Inferera portal</a>.</p>
+
+
+
+<h3><a href="https://aihubmix.com/cloud?aff=17EC&amp;utm_source=chatgpt.com"> AIHubMix Cloud</a></h3>
+
+<p>Just <strong>$19.9</strong> for the first month, with about <strong>$190 in Claude and OpenAI usage credits</strong>. The client <strong>runs seamlessly on your local machine</strong>, and you get a <strong>dedicated, always-on cloud host outside mainland China with a static public IP</strong>. Use Claude Code and Codex without a separate subscription.</p>
+
+<p>Top up anytime when you run out of credits. <strong>Claude and Codex usage can each cost as little as 10% of official API rates</strong>. Carry context across agent harnesses, bring your own subscription, or control your local computer remotely from the cloud. Close your laptop and pick up on your phone.</p>
 
 
 

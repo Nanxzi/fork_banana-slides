@@ -95,6 +95,14 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/section-rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/readme/section-rule-light.svg"><img src="./assets/readme/section-rule-light.svg" alt="" width="838" height="20"></picture></p>
 
+<h3><a href="https://aihubmix.com/cloud?aff=17EC&amp;utm_source=chatgpt.com"><img src="./assets/aihubmix-cloud-icon.png" width="38" height="28" align="absmiddle" alt=""> AIHubMix Cloud</a></h3>
+
+<p>初月はわずか <strong>$19.9</strong>。約 <strong>$190 相当の Claude と OpenAI の利用クレジット</strong>が含まれます。クライアントは<strong>ローカル環境でシームレスに動作</strong>し、<strong>中国本土外で 24 時間稼働する、固定グローバル IP 付きの専用クラウドサーバー</strong>も利用できます。追加契約なしで Claude Code と Codex を利用できます。</p>
+
+<p>クレジットを使い切ったらいつでも追加購入でき、<strong>Claude と Codex はいずれも公式 API 料金の 10% から利用できます</strong>。複数のエージェントハーネス間でコンテキストを引き継げるほか、既存のサブスクリプションを持ち込んだり、クラウド経由で手元の PC を遠隔操作したりできます。ノート PC を閉じても、スマートフォンから作業を続けられます。</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/section-rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/readme/section-rule-light.svg"><img src="./assets/readme/section-rule-light.svg" alt="" width="838" height="20"></picture></p>
+
 <p><a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=banana-slides"><img src="./assets/huoshan.png" alt="火山引擎" width="160"></a></p>
 
 <p>本プロジェクトをスポンサーしてくださった <a href="https://www.volcengine.com/activity/ai618?utm_campaign=hw&utm_content=hw&utm_medium=devrel_tool_web&utm_source=OWO&utm_term=banana-slides">火山引擎</a> に感謝いたします！海外の主要な公式 API と比較して低価格でコストパフォーマンスが高く、生成結果も同等です。中国国内から直接接続でき、特別なネットワーク環境は不要です。購読後は、Banana Slides に限らず、日常的な使用や他の互換ツールでも利用可能です。</p>
@@ -274,6 +282,8 @@
 <!-- i18n:docker -->
 ### Docker Compose を使用する🐳
 docker compose を使用して、フロントエンドとバックエンドのサービスを素早く起動します。
+
+> **クラウドサーバーが必要ですか？** [Tencent Cloud 国際版のサーバーキャンペーン](https://curl.qcloud.com/OFeBt31D)を確認してから、以下の手順でデプロイしてください。
 
 <details>
   <summary>📒 Windows/Mac ユーザー向けの説明</summary>
@@ -586,7 +596,7 @@ npm run dev
 
 グループ内での新機能の提案やフィードバックをお待ちしています〜
 
-<img width="312" alt="image" src="https://github.com/user-attachments/assets/0d861ee6-ab31-48b8-851d-11c6eb6d8669" />
+<img width="353" height="472" alt="image" src="https://github.com/user-attachments/assets/932b132d-1ab4-481d-ba5e-a8bb8bb2fc1b" />
 
 
 著者のSNSのフォローもぜひお願いします。このプロジェクトやAIに関する情報をシェアしています：
@@ -670,6 +680,14 @@ DeepWikiで直接質問することも可能です
 <p>本プロジェクトをスポンサーしてくださった <a href="https://aihubmix.com/?aff=17EC">AIHubMix</a> に感謝いたします！AIHubMix は、安定した高並列の AI 大規模モデル API 統合プラットフォームです。1つの API キーで Claude、GPT、Gemini、DeepSeek などの主要モデルにアクセスでき、複数のプロトコルに対応しています。</p>
 
 <p>登録の際、海外ユーザーは <a href="https://aihubmix.com/?aff=17EC">AIHubMix 入口</a> を、中国本土のユーザーは <a href="https://inferera.com/?aff=17EC">Inferera 入口</a> をご利用ください。</p>
+
+
+
+<h3><a href="https://aihubmix.com/cloud?aff=17EC&amp;utm_source=chatgpt.com"> AIHubMix Cloud</a></h3>
+
+<p>初月はわずか <strong>$19.9</strong>。約 <strong>$190 相当の Claude と OpenAI の利用クレジット</strong>が含まれます。クライアントは<strong>ローカル環境でシームレスに動作</strong>し、<strong>中国本土外で 24 時間稼働する、固定グローバル IP 付きの専用クラウドサーバー</strong>も利用できます。追加契約なしで Claude Code と Codex を利用できます。</p>
+
+<p>クレジットを使い切ったらいつでも追加購入でき、<strong>Claude と Codex はいずれも公式 API 料金の 10% から利用できます</strong>。複数のエージェントハーネス間でコンテキストを引き継げるほか、既存のサブスクリプションを持ち込んだり、クラウド経由で手元の PC を遠隔操作したりできます。ノート PC を閉じても、スマートフォンから作業を続けられます。</p>
 
 
 
